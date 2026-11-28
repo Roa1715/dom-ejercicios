@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="./lista_de_compras.js"></script>
+</head>
+<body>
+    <form id="form_lista_compras" novalidate>
+        <input type="text" name="escribir_tarea" id="addproducto" placeholder="escribe un producto" >
+        <p id="error" style="color: red; display: none;">este campo no puede estar vacio</p>
+        <button type="submit" >agregar producto</button>
+    </form>
+        <h2>Productos</h2>
+        <ul id="producto"></ul>
+</body>
+</html>
