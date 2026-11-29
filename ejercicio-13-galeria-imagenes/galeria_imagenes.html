@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de imágenes con miniaturas</title>
+    <style>
+        .miniatura {
+            cursor: pointer;
+            opacity: 0.6;
+        }
+        .miniatura.activa {
+            border: 3px solid black;
+            opacity: 1;
+        }
+    </style>
+    <script defer src="./galeria_imagenes.js"></script>
+</head>
+<body>
+    <h1>Galería de imágenes</h1>
+
+    <h2 id="tituloImagen">Bosque y lago</h2>
+    <img id="imagenPrincipal" src="https://picsum.photos/id/10/600/400" alt="Bosque y lago" width="400">
+
+    <div>
+        <img class="miniatura activa" src="https://picsum.photos/id/10/600/400" alt="Bosque y lago" data-titulo="Bosque y lago" width="100">
+        <img class="miniatura" src="https://picsum.photos/id/15/600/400" alt="Cascada en la montaña" data-titulo="Cascada en la montaña" width="100">
+        <img class="miniatura" src="https://picsum.photos/id/29/600/400" alt="Montañas nevadas" data-titulo="Montañas nevadas" width="100">
+        <img class="miniatura" src="https://picsum.photos/id/28/600/400" alt="Sendero en el bosque" data-titulo="Sendero en el bosque" width="100">
+    </div>
+</body>
+</html>

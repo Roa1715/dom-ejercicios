@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de tareas con estado</title>
+    <style>
+        .completada {
+            text-decoration: line-through;
+        }
+    </style>
+    <script defer src="./gestor_tareas.js"></script>
+</head>
+<body>
+    <h1>Gestor de tareas</h1>
+
+    <div>
+        <input type="text" id="inputTarea" placeholder="Escribe una tarea">
+        <select id="selectPrioridad">
+            <option value="baja">Baja</option>
+            <option value="media">Media</option>
+            <option value="alta">Alta</option>
+        </select>
+        <button type="button" id="btnAgregarTarea">Agregar tarea</button>
+    </div>
+
+    <p id="mensajeError"></p>
+    <p>Tareas pendientes: <span id="contadorPendientes">0</span></p>
+
+    <div>
+        <button type="button" id="filtroTodas">Todas</button>
+        <button type="button" id="filtroPendientes">Pendientes</button>
+        <button type="button" id="filtroCompletadas">Completadas</button>
+    </div>
+
+    <p id="mensajeHover"></p>
+    <ul id="listaTareas"></ul>
+</body>
+</html>

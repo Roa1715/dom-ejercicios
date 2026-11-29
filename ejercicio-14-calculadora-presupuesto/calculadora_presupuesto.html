@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de presupuesto</title>
+    <script defer src="./calculadora_presupuesto.js"></script>
+</head>
+<body>
+    <h1>Calculadora de presupuesto</h1>
+
+    <div>
+        <label for="presupuestoInicial">Presupuesto inicial:</label>
+        <input type="number" id="presupuestoInicial" min="0" placeholder="Ej: 50000">
+    </div>
+
+    <div>
+        <label for="nombreGasto">Nombre del gasto:</label>
+        <input type="text" id="nombreGasto" placeholder="Ej: Transporte">
+    </div>
+
+    <div>
+        <label for="valorGasto">Valor del gasto:</label>
+        <input type="number" id="valorGasto" min="0" placeholder="Ej: 5000">
+    </div>
+
+    <button type="button" id="btnAgregarGasto">Agregar gasto</button>
+    <p id="mensajeError"></p>
+
+    <h2>Resumen</h2>
+    <p>Presupuesto inicial: $<span id="resumenPresupuesto">0</span></p>
+    <p>Total gastado: $<span id="resumenGastado">0</span></p>
+    <p>Dinero restante: $<span id="resumenRestante">0</span></p>
+    <p id="alertaPresupuesto"></p>
+
+    <h2>Lista de gastos</h2>
+    <ul id="listaGastos"></ul>
+</body>
+</html>
