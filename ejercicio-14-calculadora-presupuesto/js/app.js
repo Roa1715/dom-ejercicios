@@ -21,12 +21,12 @@ function actualizarResumen() {
     resumenRestante.textContent = restante;
 
     if (restante < 0) {
-        resumenRestante.style.color = 'red';
-        alertaPresupuesto.style.color = 'red';
+        resumenRestante.classList.add('excedido');
+        alertaPresupuesto.classList.add('excedido');
         alertaPresupuesto.textContent = 'Has superado tu presupuesto';
     } else {
-        resumenRestante.style.color = '';
-        alertaPresupuesto.style.color = '';
+        resumenRestante.classList.remove('excedido');
+        alertaPresupuesto.classList.remove('excedido');
         alertaPresupuesto.textContent = '';
     }
 }

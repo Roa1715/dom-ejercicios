@@ -1,0 +1,9 @@
+.miniatura {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.miniatura.activa {
+    border: 3px solid black;
+    opacity: 1;
+}
