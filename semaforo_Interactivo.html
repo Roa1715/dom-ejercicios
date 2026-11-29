@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="./semaforo_Interactivo.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen bg-gray-100 font-sans">
+    <div class="bg-neutral-900 p-5 rounded-3xl flex flex-col gap-4 mb-6 shadow-xl ">
+         <div id="luz_roja" class="w-16 h-16 rounded-full bg-neutral-700 transition-all duration-200"></div>
+         <div id="luz_amarilla" class="w-16 h-16 rounded-full bg-neutral-700 transition-all duration-200"></div>
+         <div id="luz_verde" class="w-16 h-16 rounded-full bg-neutral-700 transition-all duration-200"></div>
+    </div>
+
+    <div class="flex gap-30">
+        <button onclick="encender('rojo')" class="px-4 py-2 bg-red-600 hover:bg-red-700 active:scale-95 text-white font-semibold rounded-lg shadow transition">
+            Rojo
+        </button >
+        <button onclick="encender('amarillo')" class="px-4 py-2 bg-yellow-500 hover:bg-yellow-600 active:scale-95 text-white font-semibold rounded-lg shadow transition">
+            Amarillo
+        </button>
+        <button onclick="encender('verde')" class="px-4 py-2 bg-green-600 hover:bg-green-700 active:scale-95 text-white font-semibold rounded-lg shadow transition">
+            Verde
+        </button>
+    </div>
+</body>
+</html>
